@@ -151,7 +151,7 @@ def main():
         ap.error(f"output dir exists and is non-empty, refusing: {out}")
     dest = out / name
     dest.mkdir(parents=True, exist_ok=True)
-    for sub in ("SKILL.md", "references", "scripts", "tests"):
+    for sub in ("SKILL.md", "references", "scripts", "tests", "agents", "assets"):
         src = skill_dir / sub
         if not src.exists():
             continue

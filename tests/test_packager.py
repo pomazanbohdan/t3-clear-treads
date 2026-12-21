@@ -29,6 +29,7 @@ class PackagerTest(unittest.TestCase):
         self.assertTrue((skill / "SKILL.md").is_file())
         self.assertTrue((skill / "references" / "scheduled-task-prompt.txt").is_file())
         self.assertTrue((skill / "scripts" / "Package-Skill.py").is_file())
+        self.assertTrue((skill / "agents" / "openai.yaml").is_file())
         self.assertTrue((self.out / "README-PORTABLE.md").is_file())
         self.assertTrue((self.out / "install.ps1").is_file())
         self.assertFalse(any(p.name == "__pycache__" for p in self.out.rglob("*")))
