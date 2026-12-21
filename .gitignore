@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.tmp-*
+*.bak-*
+pi-quarantine/
+.DS_Store
