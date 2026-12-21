@@ -1,11 +1,16 @@
 {
   "skill": "archive-agent-sessions",
-  "created_at": "2026-12-21T08:22:45Z",
+  "created_at": "2026-12-21T08:24:51Z",
   "files": [
     {
       "path": ".gitignore",
       "bytes": 64,
       "sha256": "8ca6e7ac8ad49754f1e1df835eb028f9f8d2a9046182b9215d11562c907be082"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 555,
+      "sha256": "abf6df9e8c50644d223744076198a4c10f42d5a2ef4f8e3c4de0dbb68869755c"
     },
     {
       "path": "install.ps1",
@@ -19,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3622,
-      "sha256": "2c8e244d15977d13c70fde909b24ce9eb0a60e9173c725008e605c92d233dee9"
+      "bytes": 4277,
+      "sha256": "80cd3791feba7e9efd6deee6b01ba9a78b69eee3387dea3ee1232af630901237"
     },
     {
       "path": "references/scheduled-task-prompt.txt",

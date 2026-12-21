@@ -22,10 +22,16 @@ The skill folder is this repository's root, so any of these work:
 pwsh -File install.ps1
 # or: pwsh -File install.ps1 -TargetDir <dir> [-Force]
 
-# Or clone straight into a skills source root:
-git clone https://github.com/pomazanbohdan/t3-clear-treads.git "$HOME/.agents/skills/archive-agent-sessions"   # OpenCode / T3 Code
+# Or clone straight into a skills source root (the folder MUST be named
+# archive-agent-sessions — the frontmatter `name` has to match the directory):
+git clone https://github.com/pomazanbohdan/t3-clear-treads.git "$HOME/.agents/skills/archive-agent-sessions"   # OpenCode / T3 Code / Codex (USER scope)
 git clone https://github.com/pomazanbohdan/t3-clear-treads.git "$HOME/.claude/skills/archive-agent-sessions"  # Claude Code
 ```
+
+Per-harness notes:
+
+- **Codex** (CLI/desktop): reads `~/.agents/skills` (USER scope) and repo `.agents/skills`, follows symlinked folders, and ships optional UI metadata from `agents/openai.yaml`. Since Codex CLI 0.176 the initial skill list carries names/locations only — invoke explicitly as `$archive-agent-sessions` if implicit matching misses.
+- **Claude Code**: personal skills from `~/.claude/skills`, project skills from `.claude/skills` in a repo (commit them there to share); symlinked skill folders are supported.
 
 A directory junction to a clone works too (Claude Code and OpenCode both follow it), which turns updates into `git pull`.
 

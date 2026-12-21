@@ -1,0 +1,6 @@
+# Optional Codex/ChatGPT UI metadata (agentskills.io optional agents/ dir).
+# Interface fields per OpenAI Codex skills docs (developers.openai.com/codex/skills).
+interface:
+  display_name: "Archive Agent Sessions"
+  short_description: "Archive inactive T3 subagent threads and their proven Codex/OpenCode/Pi native sessions — receipted, preview-first, reversible."
+  default_prompt: "Run the daily archive-agent-sessions cleanup: archive inactive subagent threads and their proven native sessions, then report archived/error/too-new/unresolved counts."
