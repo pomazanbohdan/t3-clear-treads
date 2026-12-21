@@ -37,7 +37,7 @@ A directory junction to a clone works too (Claude Code and OpenCode both follow 
 
 **Requirements:** Python 3.11+ (scripts are stdlib-only), PowerShell on Windows, Node.js only for the optional spawn-based step-1 driver, `codex.exe` only for Codex native stages. No secrets to configure — T3 injects its `T3_ACP_MCP_*` variables into scheduled runs.
 
-**Daily schedule (T3):** create a cleanup thread, substitute the placeholders in `references/scheduled-task-prompt.txt` (`<SKILL_DIR>`, `<WORKDIR>`, `<T3_DATABASE>`, `<CODEX_DATABASE>`), and schedule it daily 09:00 bound to that thread. The prompt includes the direct-tools fallback for step 1 and the closed-Desktop guard for sidebar writes.
+**Daily schedule (T3):** create a cleanup thread, substitute the placeholders in `references/scheduled-task-prompt.txt` (`<SKILL_DIR>`, `<WORKDIR>`, `<T3_DATABASE>`, `<CODEX_DATABASE>`), and schedule it daily 09:00 bound to that thread. After reporting, the prompt snoozes the thread until the next morning 09:00 local time, then settles it, so the thread stays on pause between runs. The prompt also includes the direct-tools fallback for step 1 and the closed-Desktop guard for sidebar writes.
 
 ## Tests
 
