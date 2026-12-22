@@ -1,6 +1,6 @@
 {
   "skill": "archive-agent-sessions",
-  "created_at": "2026-12-21T22:02:44Z",
+  "created_at": "2026-12-22T07:09:16Z",
   "files": [
     {
       "path": ".gitignore",
@@ -24,13 +24,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4430,
-      "sha256": "78142a61f3b8776c42157f5d78e99ab1b4717a40f2267742694cf3bdd7efa67d"
+      "bytes": 4446,
+      "sha256": "cc041109b1ac324acf6e3acf307204b8b55a4ccb64752832c89e22f76a9ff646"
     },
     {
       "path": "references/scheduled-task-prompt.txt",
-      "bytes": 2461,
-      "sha256": "99378a39d11bf33fd5322b380c92e1b51c1a06cd42a952df1d8c82c49252e006"
+      "bytes": 2541,
+      "sha256": "aa5a212f8a086b23036488e95c9b1c53cad59c823a295f7dfdd310dca110ece5"
     },
     {
       "path": "references/usage.md",
